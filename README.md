@@ -1,3 +1,5 @@
+![Dot plate with a pink circle hidden among yellow dots](docs/readme-banner.jpg)
+
 # Chroma - Color Vision Quest for Kids
 
 Chroma is a child-friendly color vision screening web app designed for 5-6 year olds:

@@ -1,0 +1,7 @@
+{
+  "name": "Chroma - Kids Color Vision Quest",
+  "description": "A playful, child-friendly color vision screening app designed for 5-6 year olds, featuring pseudo-isochromatic dot plates, interactive color-by-symbol matching, parent insights, and a 'See Through Their Eyes' photo filter.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

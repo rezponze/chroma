@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Logs and caches
+*.log
+.vite/
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Note: chroma-web/ (build output) is committed on purpose for DreamHost uploads

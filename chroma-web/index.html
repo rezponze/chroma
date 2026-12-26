@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="description" content="Chroma - Playful Color Vision Screening Web App for Kids (Ages 5-6)" />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Chroma - Color Vision Screening for Kids</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              kid: ['Fredoka', 'sans-serif'],
+              sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              chroma: {
+                slate: '#0f172a',
+                surface: '#f8fafc',
+                card: '#ffffff',
+                border: '#e2e8f0',
+                coral: '#f43f5e',
+                violet: '#8b5cf6',
+                amber: '#f59e0b',
+                teal: '#14b8a6',
+                mint: '#10b981',
+                sky: '#0284c7'
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-I0-KWXlR.js"></script>
+  </head>
+  <body class="bg-slate-900 text-slate-800 antialiased select-none overflow-x-hidden min-h-screen">
+    <div id="root"></div>
+  </body>
+</html>
